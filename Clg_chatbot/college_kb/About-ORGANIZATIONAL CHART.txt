@@ -1,0 +1,64 @@
+ORGANIZATIONAL CHART
+
+Top Level:
+Chairman
+Executive Committee
+Governing Board
+Correspondent
+Principal
+
+Main Divisions:
+
+1. Academic
+- IQAC
+  - IQAC Coordinators
+- Head of the Departments
+  - Professor / Associate Professor / Assistant Professor
+  - System Admin, Lab Technician, Lab Assistants
+- Physical Education
+  - Physical Director
+- Library
+  - Librarian
+  - Staff
+
+2. Administration
+- EDII Cell
+  - EDII Staff
+- NSS
+  - NSS Coordinator
+  - NSS Staff
+- Exam Cell
+  - Exam Coordinator
+  - Exam Cell Staff
+- Admission Cell
+  - Admission Coordinator
+  - Admission Cell Staff
+- Scholarship Cell
+  - Scholarship Coordinator
+  - Scholarship Cell Staff
+- R & D Cell
+  - R & D Cell Coordinator
+  - R & D Cell Staff
+- Fine Arts Club
+  - Club Coordinator
+  - Club Staff
+
+3. Supporting Units
+- Hostel
+  - Deputy Warden
+  - Staff
+- Transport
+  - Transport Officer
+  - Driver
+- Campus Maintenance
+  - Supervisor
+  - Staff
+- Office
+  - Admission A
+  - Student Affairs B
+  - Account C
+  - Dispatch D
+  - Establishment E
+  - Staff
+  - Accounts Officer
+  - Cashier

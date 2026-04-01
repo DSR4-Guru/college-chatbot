@@ -1,0 +1,23 @@
+FACILITIES:
+
+CSE LABS:
+
+Networks Lab:
+- Systems: 34 desktops
+- Software: Java, Python, NetBeans, Oracle
+- Features: Network configuration, protocol analysis
+
+Data Science Lab:
+- Systems: 34 desktops
+- Software: Python, Node.js, Docker
+- Features: Data analysis, visualization
+
+Project Lab:
+- Systems: 41 desktops
+- Software: Python, Android, Matlab
+- Features: Project development, testing
+
+System Software Lab:
+- Systems: 33 desktops
+- Software: C++, NetBeans, ArgoUML
+- Features: Compiler design, system tools
